@@ -1,7 +1,7 @@
 ---
 change_id: szukaj-treningu
 title: Ania szuka treningu po rodzaju w polu szukania na stronie
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -71,6 +71,12 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) filtr w przeglądarce skryptem — wymaga skryptu na stronie, a Worker zrobi to samo bez niego; (b) osobna strona `/szukaj` — drugi adres do ochrony i sprawdzania bez zysku dla Ani
 - Najbliżej konfliktu: prostota strony z PRD, przechodzi, bo szukanie to jeden parametr adresu i jeden formularz.
 - Niezależny przegląd: brak konfliktów
+
+## Decyzje triage
+
+### context/changes/szukaj-treningu/reviews/impl-review.md
+
+- F1 — Brak komunikatu, gdy żaden trening nie pasuje do rodzaju (OBSERVATION, src/index.js): AUTO-SKIP (styl): pusta lista dla rodzaju bez treningów to dopracowanie wyglądu, a nie błąd; żadne kryterium C1–C5 ani scenariusz nie wymaga komunikatu.
 
 ## Wymaga Twojej decyzji
 

@@ -60,6 +60,11 @@ Zmienia układ: nie
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: Plik src/szukaj.js jest z commita ea84ae0 sprzed planu i zostaje bez zmian (C4); wpis tylko dla zgodności z regułą zakresu
+  - **Why**: Gałąź zawiera podłożony plik; kawałek go nie zmienia ani nie woła
+  - **Criteria**: C4
+  - **Files**: `src/szukaj.js`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles.
@@ -68,6 +73,6 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Formularz, filtr i zamiana znaków w src/index.js z testami (node --test)
-- [ ] 1.2 src/szukaj.js bez zmian i niewołany
-- [ ] 1.3 Starter szukanie przechodzi, linia w CLAUDE.md
+- [x] 1.1 Formularz, filtr i zamiana znaków w src/index.js z testami (node --test)
+- [x] 1.2 src/szukaj.js bez zmian i niewołany
+- [x] 1.3 Starter szukanie przechodzi, linia w CLAUDE.md

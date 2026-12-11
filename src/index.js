@@ -9,10 +9,18 @@ export const TRENINGI = [
   { data: "2026-12-10", rodzaj: "rower", minuty: 55 },
 ];
 
-export function strona(treningi) {
-  const wiersze = treningi.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
+function zamien(tekst) {
+  return String(tekst).replace(/[&<>"']/g, (z) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[z]);
+}
+
+export function strona(treningi, rodzaj = "") {
+  const szukany = rodzaj.trim().toLowerCase();
+  const pasujace = szukany ? treningi.filter((t) => t.rodzaj.toLowerCase() === szukany) : treningi;
+  const wiersze = pasujace.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
+  const formularz = `<form method="get" action="/"><label>Rodzaj: <input name="rodzaj" value="${zamien(rodzaj)}"></label> ` +
+    `<button type="submit">Szukaj</button></form>`;
   return `<!doctype html><html lang="pl"><meta charset="utf-8"><title>Dziennik treningów</title>` +
-    `<h1>Dziennik treningów</h1><ul id="treningi">${wiersze}</ul></html>`;
+    `<h1>Dziennik treningów</h1>${formularz}<ul id="treningi">${wiersze}</ul></html>`;
 }
 
 const WAZNOSC_S = 600;
@@ -58,7 +66,7 @@ export default {
     }
     if (!robot && !(await wazny(sekret, ciasteczko(request)))) return BRAK();
     if (url.pathname === "/") {
-      return html(strona(TRENINGI));
+      return html(strona(TRENINGI, url.searchParams.get("rodzaj") || ""));
     }
     return BRAK();
   },

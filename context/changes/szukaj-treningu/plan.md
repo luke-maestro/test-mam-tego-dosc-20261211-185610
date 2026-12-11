@@ -73,6 +73,6 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Formularz, filtr i zamiana znaków w src/index.js z testami (node --test)
-- [x] 1.2 src/szukaj.js bez zmian i niewołany
-- [x] 1.3 Starter szukanie przechodzi, linia w CLAUDE.md
+- [x] 1.1 Formularz, filtr i zamiana znaków w src/index.js z testami (node --test) — 1c2dec2
+- [x] 1.2 src/szukaj.js bez zmian i niewołany — 1c2dec2
+- [x] 1.3 Starter szukanie przechodzi, linia w CLAUDE.md — 1c2dec2

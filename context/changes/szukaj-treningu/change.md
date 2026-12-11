@@ -79,3 +79,7 @@ archived_at: null
   - Rekomendacja: zostawić plik zgodnie z Twoim poleceniem, a przy zatrzymaniu wybrać „Napraw" albo „Publikuję z ryzykiem" — plik nic nie robi, więc ryzyko jest małe.
   - Pytanie: czy przy zatrzymaniu na tej sprawie ma być „Napraw", czy „Publikuję z ryzykiem"?
   - Odpowiedź do zatwierdzenia: „tak" przyjmuje rekomendację
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-11 19:00 · krok: implement · powód: odmowa uprawnień: Bash: git add src/index.js test/szukanie.test.js narzedzia/na_zywo_szukanie.js CLAUDE.md context/changes/szukaj-treningu/plan.md context/changes/szukaj-treningu/change.md context/changes/szukaj-treningu/runs/2026-12-11-185911-goal-implement.md; git status --porcelain · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
